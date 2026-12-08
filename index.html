@@ -7,6 +7,18 @@
   <meta name="description" content="Official privacy and support information for Go AnyWay.">
   <title>Go AnyWay — Direction, not directions.</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .download-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .download-actions .button { margin-top: 0; }
+    .launch-badge { display: block; }
+  </style>
 </head>
 <body>
 
@@ -36,7 +48,13 @@
       <div class="eyebrow">Go AnyWay</div>
       <h1>Direction,<br>not directions.</h1>
       <p class="lede">Go AnyWay points toward your destination and shows the distance remaining—without routes, maps, or turn-by-turn instructions.</p>
-      <a class="button" href="https://apps.apple.com/app/apple-store/id6794878852?pt=118327237&amp;ct=app%20website&amp;mt=8">Download on the App Store</a>
+      <div class="download-actions">
+        <a class="button" href="https://apps.apple.com/app/apple-store/id6794878852?pt=118327237&amp;ct=app%20website&amp;mt=8">Download on the App Store</a>
+        <a href="https://launchonwatch.com/apps/go-anyway-app" title="Go AnyWay App on Launch on Watch">
+          <img class="launch-badge" src="https://launchonwatch.com/badge/go-anyway-app.svg?size=compact"
+            alt="Go AnyWay App on Launch on Watch" width="200" height="40" loading="lazy">
+        </a>
+      </div>
     </section>
     <section class="cards" aria-label="Information">
       <a class="card" href="privacy.html">
